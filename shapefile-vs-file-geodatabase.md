@@ -105,3 +105,6 @@ Understanding this difference is essential for any GIS professional.
 
 Author: Lakshman Krishnan  
 GIS Analyst | Spatial Data Specialist  
+
+Originally published on Medium:
+(https://medium.com/@lakshmankrishnan.gis/shapefile-vs-file-geodatabase-when-to-use-what-75a7c80843a4)
